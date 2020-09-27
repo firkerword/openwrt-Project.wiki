@@ -1,18 +1,25 @@
-## 固件来源：
+# OpenWrt18.06-X86-64稳定版云编译项目
+
+## 固件来源
 
 P3TERX云编译脚本地址：[https://github.com/P3TERX/Actions-OpenWrt](https://github.com/P3TERX/Actions-OpenWrt)
 
 lean固件源码地址：[https://github.com/coolsnowwolf/openwrt](https://github.com/coolsnowwolf/openwrt)
 
-lean稳定源码版本，内核为**4.19**版，分为***自用版、精简版***
+感谢所有openwrt固件源码作者以及所有插件源码作者。
+
+## 固件说明
+
+lean稳定源码版本，内核为**4.19**版，分为***自用版（名称为openwrt-ZY）、精简版（名称为openwrt-jing）***
 
 不定时更新
 
 > `ip：192.168.1.1 密码：password`
 
-追新版云编译地址：[https://github.com/firker/openwrt-Exclusive](https://github.com/firker/openwrt-Exclusive)
+## 固件下载
 
-感谢所有openwrt固件源码作者以及所有插件源码作者。
+### 点击[Actions](https://github.com/firkerword/openwrt-stable-version/actions)  选择需要的版本
+![avatar](boc/c.png)
 
 ## 固件截图：
 ### 精简版固件截图：
@@ -22,5 +29,8 @@ lean稳定源码版本，内核为**4.19**版，分为***自用版、精简版**
 ## 下载方式：点击[Actions](https://github.com/firkerword/openwrt-stable-version/actions)  选择需要的版本
 ![avatar](https://raw.githubusercontent.com/firkerword/openwrt-stable-version/main/boc/c.png)
 
-## 联系[Tg频道订阅](https://t.me/zhinengchaoshenzhe)
+### 其他
 
+[Tg频道订阅](https://t.me/zhinengchaoshenzhe)
+
+追新版云编译地址：[https://github.com/firker/openwrt-Exclusive](https://github.com/firker/openwrt-Exclusive)
