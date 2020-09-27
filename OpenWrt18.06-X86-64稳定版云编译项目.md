@@ -31,6 +31,6 @@ lean稳定源码版本，内核为**4.19**版，分为***自用版（名称为op
 
 ### 其他
 
-[Tg频道订阅](https://t.me/zhinengchaoshenzhe)
+联系：[Tg频道订阅](https://t.me/zhinengchaoshenzhe)
 
 追新版云编译地址：[https://github.com/firker/openwrt-Exclusive](https://github.com/firker/openwrt-Exclusive)
