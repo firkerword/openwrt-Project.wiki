@@ -19,7 +19,7 @@ lean稳定源码版本，内核为**4.19**版，分为***自用版（名称为op
 ## 固件下载
 
 ### 点击[Actions](https://github.com/firkerword/openwrt-stable-version/actions)  选择需要的版本
-![avatar](boc/c.png)
+![avatar](https://raw.githubusercontent.com/firkerword/openwrt-stable-version/main/boc/c.png)
 
 ## 固件截图：
 ### 精简版固件截图：
