@@ -1,5 +1,3 @@
-# OpenWrt18.06-X86-64稳定版云编译项目
-
 ## 固件来源
 
 P3TERX云编译脚本地址：[https://github.com/P3TERX/Actions-OpenWrt](https://github.com/P3TERX/Actions-OpenWrt)
